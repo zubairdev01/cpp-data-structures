@@ -80,6 +80,9 @@
 
 
 
+
+
+
 // Find min and max in a Binary Search Tree - ITERATIVE (while loop)
 //#include <iostream>
 //using namespace std;
@@ -99,8 +102,12 @@
 //        root->data = data;
 //        root->left = root->right = NULL;
 //    }
-//    else if (data <= root->data) root->left = Insert(root->left, data);
-//    else                         root->right = Insert(root->right, data);
+//    else if (data <= root->data) 
+//	root->left = Insert(root->left, data);
+//	
+//    else                         
+//	root->right = Insert(root->right, data);
+//	
 //    return root;
 //}
 //
@@ -185,8 +192,11 @@
 //        root->data = data;
 //        root->left = root->right = NULL;
 //    }
-//    else if (data <= root->data) root->left = Insert(root->left, data);
-//    else                         root->right = Insert(root->right, data);
+//    
+//    else if (data <= root->data) 
+//	root->left = Insert(root->left, data);
+//    else                         
+//	root->right = Insert(root->right, data);
 //    return root;
 //}
 //
